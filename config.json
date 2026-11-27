@@ -1,0 +1,44 @@
+{
+  "github_user": "rodolfo91",
+  "header": "rodolfo@github",
+  "career_start": "2015-01-01",
+  "timezone_offset_hours": -4,
+  "line_width": 60,
+  "stats_left_width": 33,
+  "sections": [
+    {
+      "title": null,
+      "rows": [
+        ["OS", "Windows, Linux"],
+        ["Uptime", "{uptime}"],
+        ["Host", "Omni IT"],
+        ["Kernel", "Tech Lead & Sr. Software Engineer"],
+        ["IDE", "IntelliJ IDEA, VS Code, GeneXus"]
+      ]
+    },
+    {
+      "title": null,
+      "rows": [
+        ["Languages.Programming", "Java, SQL, TypeScript, Python"],
+        ["Languages.Real", "Portuguese, English"],
+        ["Hobbies", "Football, UFC, Cars"]
+      ]
+    },
+    {
+      "title": "Stack",
+      "rows": [
+        ["Backend", "Spring Boot, Node.js, Freedom Framework"],
+        ["Frontend", "Angular, React, ZK"],
+        ["Data", "Oracle, PostgreSQL, SQL Server, PL/SQL"],
+        ["ERP", "Sankhya, GeneXus, APIs & Go-Lives"]
+      ]
+    },
+    {
+      "title": "Contact",
+      "rows": [
+        ["Email", "rodolfofna@gmail.com"],
+        ["LinkedIn", "in/rodolfoaraujo91"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1030px" height="584px" viewBox="0 0 1030 584" font-family="ConsolasFallback,Consolas,'DejaVu Sans Mono',Menlo,'Liberation Mono',monospace">
+<style>
+@font-face { src: local('Consolas'), local('Consolas Bold'); font-family: 'ConsolasFallback'; font-display: swap; -webkit-size-adjust: 109%; size-adjust: 109%; }
+.ascii { fill: #24292f; font-size: 13px; }
+.txt { fill: #24292f; font-size: 16px; }
+.title { fill: #0969da; } .key { fill: #953800; } .value { fill: #24292f; }
+.cc { fill: #8c959f; } .add { fill: #1a7f37; } .del { fill: #cf222e; }
+text, tspan { white-space: pre; }
+</style>
+<rect x="0.5" y="0.5" width="1029" height="583" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+<text class="ascii">
+<tspan x="22" y="59.4">                 =*+++++++=:</tspan>
+<tspan x="22" y="72.9">              .*#######*+=+*##*+</tspan>
+<tspan x="22" y="86.4">            =#%%%%%%%%###%%###***=</tspan>
+<tspan x="22" y="99.9">          =%%%%%%%%%%%%%%%%%%%%%%#*:</tspan>
+<tspan x="22" y="113.4">         +%%%%#+++++++**###%%%%%%%##+</tspan>
+<tspan x="22" y="126.9">        *#%%*-....::::..-=++**##%%%%#-</tspan>
+<tspan x="22" y="140.4">      +****-.............:--==++*##%%#</tspan>
+<tspan x="22" y="153.9">      ####-.................:--=====##=</tspan>
+<tspan x="22" y="167.4">      #%%*...................:-----:*##</tspan>
+<tspan x="22" y="180.9">     =%%#*:....................:--::+##</tspan>
+<tspan x="22" y="194.4">       #*+:.....................::::+##</tspan>
+<tspan x="22" y="207.9">     +%.:=:..-+++===--::::::----::.:=##</tspan>
+<tspan x="22" y="221.4">    -=..:--=*++++***+=----=+*****++-:*#</tspan>
+<tspan x="22" y="234.9">     ...=-===+*###**+=-.:--=+**+=----=*</tspan>
+<tspan x="22" y="248.4">    ...:*--=+***##+*++...:+**%%***=-:-*:</tspan>
+<tspan x="22" y="261.9">      -*+::----==+++==....==++=====-.:+:</tspan>
+<tspan x="22" y="275.4">     -=#=:.:::::-----:....:-----::::..=-* *-</tspan>
+<tspan x="22" y="288.9">    - **=-::::::::---......----::::..:++## *</tspan>
+<tspan x="22" y="302.4">   = *+++=-:::::::--........:::::::.:--.:+</tspan>
+<tspan x="22" y="315.9">    =++===-:::::::-==+=-::=--::::::::-=--=*</tspan>
+<tspan x="22" y="329.4">       -===-::::----=++=====--:::::::=***</tspan>
+<tspan x="22" y="342.9">      ...:=--:-----=+==++++=--:::::::+**</tspan>
+<tspan x="22" y="356.4">       ....----==++=+++======++-::::-=++</tspan>
+<tspan x="22" y="369.9">        ....:==+++***++++++++++-:::-+==</tspan>
+<tspan x="22" y="383.4">          ...:++====++++===-----::-*%#+</tspan>
+<tspan x="22" y="396.9">        +  ===-*++====+**=----==--=*##</tspan>
+<tspan x="22" y="410.4">            **##*++===++++=---=+= +-+:</tspan>
+<tspan x="22" y="423.9">         # #%#  %#********++**#*+**-+**</tspan>
+<tspan x="22" y="437.4">      -=  %@@@%%%%%%#####*########*==+  -</tspan>
+<tspan x="22" y="450.9">     =- %@@@@@@@@%#####%%%%%%%%@@@%%#*+:-:</tspan>
+<tspan x="22" y="464.4">   -  =%%@@@@@@@@@%#***####%@@@%%%%%%*++=.</tspan>
+<tspan x="22" y="477.9">   = .*%%@@@@@@@@@@#***###%@@@%@@@@@%#-+*</tspan>
+<tspan x="22" y="491.4">=-.  :#%%@@@@@@@@@@%#**###%@@%@@@@@%%+.=#</tspan>
+<tspan x="22" y="504.9">  =* %#%%%@@@@@@@@@#######%@%%%@%%%*+.:**</tspan>
+<tspan x="22" y="518.4">    ***#@%%@@@@@@@%########%@%%#*=-:=+##=</tspan>
+<tspan x="22" y="531.9">     + *#  @@@@@%####*****###%%%%%%%%%#*</tspan>
+</text>
+<text class="txt">
+<tspan x="420" y="44.8"><tspan class="title">rodolfo@github</tspan><tspan class="cc"> —————————————————————————————————————————————</tspan></tspan>
+<tspan x="420" y="84.8"><tspan class="key">OS</tspan>:<tspan class="cc"> ......................................... </tspan><tspan class="value">Windows, Linux</tspan></tspan>
+<tspan x="420" y="104.8"><tspan class="key">Uptime</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">11 years, 10 months, 26 days</tspan></tspan>
+<tspan x="420" y="124.8"><tspan class="key">Host</tspan>:<tspan class="cc"> .............................................. </tspan><tspan class="value">Omni IT</tspan></tspan>
+<tspan x="420" y="144.8"><tspan class="key">Kernel</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">Tech Lead &amp; Sr. Software Engineer</tspan></tspan>
+<tspan x="420" y="164.8"><tspan class="key">IDE</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">IntelliJ IDEA, VS Code, GeneXus</tspan></tspan>
+<tspan x="420" y="204.8"><tspan class="key">Languages.Programming</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">Java, SQL, TypeScript, Python</tspan></tspan>
+<tspan x="420" y="224.8"><tspan class="key">Languages.Real</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="value">Portuguese, English</tspan></tspan>
+<tspan x="420" y="244.8"><tspan class="key">Hobbies</tspan>:<tspan class="cc"> ............................... </tspan><tspan class="value">Football, UFC, Cars</tspan></tspan>
+<tspan x="420" y="284.8"><tspan class="title">— Stack </tspan><tspan class="cc">————————————————————————————————————————————————————</tspan></tspan>
+<tspan x="420" y="304.8"><tspan class="key">Backend</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">Spring Boot, Node.js, Freedom Framework</tspan></tspan>
+<tspan x="420" y="324.8"><tspan class="key">Frontend</tspan>:<tspan class="cc"> ............................... </tspan><tspan class="value">Angular, React, ZK</tspan></tspan>
+<tspan x="420" y="344.8"><tspan class="key">Data</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">Oracle, PostgreSQL, SQL Server, PL/SQL</tspan></tspan>
+<tspan x="420" y="364.8"><tspan class="key">ERP</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Sankhya, GeneXus, APIs &amp; Go-Lives</tspan></tspan>
+<tspan x="420" y="404.8"><tspan class="title">— Contact </tspan><tspan class="cc">——————————————————————————————————————————————————</tspan></tspan>
+<tspan x="420" y="424.8"><tspan class="key">Email</tspan>:<tspan class="cc"> ................................ </tspan><tspan class="value">rodolfofna@gmail.com</tspan></tspan>
+<tspan x="420" y="444.8"><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ............................... </tspan><tspan class="value">in/rodolfoaraujo91</tspan></tspan>
+<tspan x="420" y="484.8"><tspan class="title">— GitHub Stats </tspan><tspan class="cc">—————————————————————————————————————————————</tspan></tspan>
+<tspan x="420" y="504.8"><tspan class="key">Repos</tspan>:<tspan class="cc"> ....... </tspan><tspan class="value">3</tspan><tspan class="value"> {Contributed: 3}</tspan><tspan class="cc"> | </tspan><tspan class="key">Stars</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">1</tspan></tspan>
+<tspan x="420" y="524.8"><tspan class="key">Commits</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">0</tspan><tspan class="cc"> | </tspan><tspan class="key">Followers</tspan>:<tspan class="cc"> ........... </tspan><tspan class="value">3</tspan></tspan>
+<tspan x="420" y="544.8"><tspan class="key">Lines of Code</tspan>:<tspan class="cc"> .............................. </tspan><tspan class="value">0</tspan><tspan class="cc"> ( </tspan><tspan class="add">0++</tspan><tspan class="cc">, </tspan><tspan class="del">0--</tspan><tspan class="cc"> )</tspan></tspan>
+</text>
+</svg>
